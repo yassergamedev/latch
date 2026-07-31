@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Latch</string>
+    <string name="tile_label">Latch</string>
+    <string name="tile_locked">Locked</string>
+    <string name="tile_ready">Tap to lock</string>
+    <string name="tile_setup_required">Set sequence first</string>
+
+    <string name="setup_title">Latch</string>
+    <string name="setup_subtitle">Lock both Thor screens with a face-button sequence — like a PIN made of A, B, X, Y.</string>
+
+    <string name="setup_accessibility_title">Button detection</string>
+    <string name="setup_accessibility_ready">Accessibility enabled. Lock overlay can capture joystick buttons.</string>
+    <string name="setup_accessibility_needed">Enable accessibility so Latch can read button presses while locked.</string>
+    <string name="btn_enable_accessibility">Enable button detection</string>
+    <string name="accessibility_service_label">Latch</string>
+    <string name="accessibility_service_description">Shows a lock overlay on both screens, protects selected apps, and listens for your button unlock sequence. Does not read private screen content.</string>
+
+    <string name="setup_sequence_title">Unlock sequence</string>
+    <string name="setup_sequence_missing">No sequence set. Record at least 4 buttons.</string>
+    <string name="setup_sequence_set">Sequence: %1$s</string>
+    <string name="btn_set_sequence">Set unlock sequence</string>
+
+    <string name="setup_backup_title">Backup unlock</string>
+    <string name="setup_backup_missing">No PIN or pattern. Set a backup in case you forget the buttons.</string>
+    <string name="setup_backup_pin_only">PIN set</string>
+    <string name="setup_backup_pattern_only">Pattern set</string>
+    <string name="setup_backup_both">PIN and pattern set</string>
+    <string name="btn_set_backup">Set PIN / pattern backup</string>
+
+    <string name="backup_title">Backup unlock</string>
+    <string name="backup_subtitle">If you forget your button sequence, unlock with a PIN and/or pattern instead.</string>
+    <string name="backup_pin_title">PIN</string>
+    <string name="backup_pin_missing">No PIN set</string>
+    <string name="backup_pin_set">PIN is set</string>
+    <string name="backup_pin_enter">Enter a new PIN (4–8 digits)</string>
+    <string name="backup_pin_confirm">Confirm PIN</string>
+    <string name="backup_pin_hint">PIN</string>
+    <string name="backup_pin_invalid">PIN must be 4–8 digits.</string>
+    <string name="backup_pin_mismatch">PINs don’t match. Try again.</string>
+    <string name="backup_pin_saved">Backup PIN saved.</string>
+    <string name="backup_pin_removed">PIN removed.</string>
+    <string name="btn_backup_remove_pin">Remove PIN</string>
+    <string name="backup_pattern_title">Pattern</string>
+    <string name="backup_pattern_missing">No pattern set</string>
+    <string name="backup_pattern_set">Pattern is set</string>
+    <string name="backup_pattern_draw">Draw a new pattern (min 4 dots)</string>
+    <string name="backup_pattern_confirm">Draw the same pattern again</string>
+    <string name="backup_pattern_short">Connect at least 4 dots.</string>
+    <string name="backup_pattern_mismatch">Patterns don’t match. Try again.</string>
+    <string name="backup_pattern_saved">Backup pattern saved.</string>
+    <string name="backup_pattern_removed">Pattern removed.</string>
+    <string name="btn_backup_remove_pattern">Remove pattern</string>
+
+    <string name="setup_options_title">Options</string>
+    <string name="option_auto_lock">Auto-lock when screen turns off</string>
+    <string name="btn_battery">Disable battery optimization</string>
+    <string name="btn_lock_now">Lock now</string>
+
+    <string name="sequence_setup_title">Unlock sequence</string>
+    <string name="sequence_setup_subtitle">Press face / shoulder buttons (min 4). No D-pad or sticks. Press Done when finished, then confirm the same sequence.</string>
+    <string name="sequence_recording">Recording…</string>
+    <string name="sequence_confirm">Confirm sequence</string>
+    <string name="sequence_current">%1$s</string>
+    <string name="sequence_empty">Press buttons to build your sequence</string>
+    <string name="btn_sequence_done">Done</string>
+    <string name="btn_sequence_clear">Clear</string>
+    <string name="btn_sequence_save">Save sequence</string>
+    <string name="sequence_too_short">Need at least 4 buttons.</string>
+    <string name="sequence_mismatch">Sequences don’t match. Try again.</string>
+    <string name="sequence_saved">Unlock sequence saved.</string>
+
+    <string name="setup_app_lock_title">App lock</string>
+    <string name="setup_app_lock_none">No apps locked. Choose apps that require your sequence when opened.</string>
+    <string name="setup_app_lock_count">%1$d app(s) locked</string>
+    <string name="btn_manage_app_lock">Choose apps to lock</string>
+    <string name="app_lock_title">Locked apps</string>
+    <string name="app_lock_subtitle">When you open a selected app, Latch asks for your sequence on that screen only — you can leave anytime without unlocking. Choose how long unlock lasts below.</string>
+    <string name="app_lock_search">Search apps</string>
+    <string name="btn_save_locked_apps">Save</string>
+    <string name="app_lock_saved">Locked apps saved.</string>
+    <string name="app_unlock_mode_title">After unlock</string>
+    <string name="app_unlock_relock">Relock next time I leave the app</string>
+    <string name="app_unlock_keep">Stay unlocked until I lock the device</string>
+    <string name="app_unlock_timed">Stay unlocked for a set time</string>
+    <string name="app_unlock_duration">Unlock duration</string>
+    <string name="app_unlock_minutes">%1$d minutes</string>
+
+    <string name="setup_appear_title">Lock look</string>
+    <string name="setup_appear_hint">Live/custom wallpapers per screen, fonts, and bottom lock text.</string>
+    <string name="btn_customize_look">Customize lock screen</string>
+    <string name="appear_title">Lock appearance</string>
+    <string name="appear_subtitle">Top shows a big lock. Bottom shows clock and unlock UI. Custom media can be photos, GIFs, or looping video.</string>
+    <string name="appear_preview_top">Top screen</string>
+    <string name="appear_preview_bottom">Bottom screen</string>
+    <string name="appear_bg_title">Background</string>
+    <string name="appear_bg_wallpaper">Device wallpaper</string>
+    <string name="appear_bg_solid">Solid color</string>
+    <string name="appear_bg_custom">Live / custom media</string>
+    <string name="appear_solid_color">Color</string>
+    <string name="appear_pick_top">Choose top wallpaper (image / GIF / video)</string>
+    <string name="appear_pick_bottom">Choose bottom wallpaper (image / GIF / video)</string>
+    <string name="appear_bottom_same">Use same media on bottom screen</string>
+    <string name="appear_scrim">Dim overlay</string>
+    <string name="appear_elements_title">Show on bottom</string>
+    <string name="appear_show_clock">Clock</string>
+    <string name="appear_show_icon">Lock icon</string>
+    <string name="appear_icon_position">Lock icon position (top screen)</string>
+    <string name="appear_icon_opacity">Lock icon opacity</string>
+    <string name="appear_icon_pos_center">Center</string>
+    <string name="appear_icon_pos_top">Top</string>
+    <string name="appear_icon_pos_bottom">Bottom</string>
+    <string name="appear_icon_pos_start">Left</string>
+    <string name="appear_icon_pos_end">Right</string>
+    <string name="appear_icon_pos_top_start">Top left</string>
+    <string name="appear_icon_pos_top_end">Top right</string>
+    <string name="appear_icon_pos_bottom_start">Bottom left</string>
+    <string name="appear_icon_pos_bottom_end">Bottom right</string>
+    <string name="appear_show_title">Title</string>
+    <string name="appear_show_hint">Hint text</string>
+    <string name="appear_show_dots">Progress dots</string>
+    <string name="appear_font">Font</string>
+    <string name="appear_font_default">Default</string>
+    <string name="appear_font_light">Light</string>
+    <string name="appear_font_serif">Serif</string>
+    <string name="appear_font_mono">Monospace</string>
+    <string name="appear_clock_size">Clock size</string>
+
+    <string name="lock_title">Device locked</string>
+    <string name="lock_title_app">App locked</string>
+    <string name="lock_hint">Enter your button sequence</string>
+    <string name="lock_hint_app">Unlock this app, or leave with Home / Back</string>
+    <string name="lock_hint_pin">Enter your backup PIN</string>
+    <string name="lock_hint_pattern">Draw your backup pattern</string>
+    <string name="lock_mode_buttons">Buttons</string>
+    <string name="lock_mode_pin">PIN</string>
+    <string name="lock_mode_pattern">Pattern</string>
+    <string name="pin_key_enter">OK</string>
+    <string name="pin_key_back">⌫</string>
+    <string name="lock_locked_out">Too many attempts — wait %1$d s</string>
+    <string name="lock_wrong">Wrong sequence</string>
+    <string name="lock_wrong_backup">Wrong PIN or pattern</string>
+
+    <string name="notification_channel_name">Latch</string>
+    <string name="notification_locked">Locked — enter button sequence to unlock</string>
+    <string name="notification_watching">Watching for screen-off to auto-lock</string>
+    <string name="lock_need_accessibility">Enable accessibility first</string>
+    <string name="lock_need_sequence">Set an unlock sequence first</string>
+</resources>

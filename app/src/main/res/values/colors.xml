@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5B8DEF</color>
+    <color name="primary_container">#1A2744</color>
+    <color name="background">#0B0D10</color>
+    <color name="surface">#151820</color>
+    <color name="on_surface">#E8EAED</color>
+    <color name="on_surface_variant">#AEB4BE</color>
+    <color name="lock_accent">#7CB3FF</color>
+    <color name="error">#F28B82</color>
+    <color name="dot_empty">#3A3F4B</color>
+    <color name="dot_filled">#7CB3FF</color>
+</resources>

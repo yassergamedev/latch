@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fallback mark if the PNG foreground isn't used -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,50v-8c0,-7.7 6.3,-14 14,-14s14,6.3 14,14v8h-7v-8c0,-3.9 -3.1,-7 -7,-7s-7,3.1 -7,7v8H40z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,52h56c2.2,0 4,1.8 4,4v12c0,3.5 -2,6.6 -5.1,8.1L77,88H31l-3.9,-11.9C24,74.6 22,71.5 22,68V56c0,-2.2 1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#7CB3FF"
+        android:pathData="M54,61c2.2,0 4,1.8 4,4 0,1.4 -0.7,2.6 -1.8,3.3L58,78h-8l1.8,-9.7C50.7,67.6 50,66.4 50,65c0,-2.2 1.8,-4 4,-4z" />
+</vector>

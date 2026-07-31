@@ -1,0 +1,22 @@
+# Built outputs
+/build/
+app/build/
+.gradle/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Android
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local JDK / Gradle (junction or download)
+.jdk/
+.gradle-home/
+gradle.properties.local
