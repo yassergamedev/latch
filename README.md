@@ -48,3 +48,9 @@ cd c:\Users\mezra\joystick-lock
 ```
 
 Uses the local `.jdk` folder when present (junction to Screen Switcher’s JDK is fine).
+
+## Support
+
+If Latch helps you out, optional tips are welcome:
+
+**[Support me on Ko-fi](https://ko-fi.com/d06d60)**

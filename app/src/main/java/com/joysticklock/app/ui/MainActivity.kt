@@ -57,6 +57,9 @@ class MainActivity : AppCompatActivity() {
             requestBatteryExemption()
         }
         btnLockNow.setOnClickListener { lockNow() }
+        findViewById<MaterialButton>(R.id.btnSupportMe).setOnClickListener {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.support_url))))
+        }
 
         switchAutoLock.isChecked = SequencePreferences.isAutoLockEnabled(this)
         switchAutoLock.setOnCheckedChangeListener { _, checked ->

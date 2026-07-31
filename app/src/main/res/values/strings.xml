@@ -56,6 +56,8 @@
     <string name="option_auto_lock">Auto-lock when screen turns off</string>
     <string name="btn_battery">Disable battery optimization</string>
     <string name="btn_lock_now">Lock now</string>
+    <string name="btn_support_me">Support me</string>
+    <string name="support_url" translatable="false">https://ko-fi.com/d06d60</string>
 
     <string name="sequence_setup_title">Unlock sequence</string>
     <string name="sequence_setup_subtitle">Press face / shoulder buttons (min 4). No D-pad or sticks. Press Done when finished, then confirm the same sequence.</string>
